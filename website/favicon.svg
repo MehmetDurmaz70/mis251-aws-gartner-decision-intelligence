@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#0f1419"/>
+  <!-- 2x2 Magic Quadrant Grid -->
+  <rect x="8" y="8" width="22" height="22" rx="5" fill="#184e77" opacity="0.65"/>
+  <!-- Highlighted Top-Right Leaders Quadrant -->
+  <rect x="34" y="8" width="22" height="22" rx="5" fill="#34a0a4"/>
+  <rect x="8" y="34" width="22" height="22" rx="5" fill="#184e77" opacity="0.45"/>
+  <rect x="34" y="34" width="22" height="22" rx="5" fill="#184e77" opacity="0.75"/>
+  <!-- Leader Star / Dot -->
+  <circle cx="47" cy="17" r="4.5" fill="#d9ed92"/>
+  <circle cx="19" cy="19" r="2.6" fill="#e8edf1" opacity="0.8"/>
+  <circle cx="45" cy="45" r="2.6" fill="#6cd1d5"/>
+  <circle cx="19" cy="45" r="2.4" fill="#d9ed92" opacity="0.7"/>
+</svg>

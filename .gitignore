@@ -1,0 +1,14 @@
+# AWS Private Keys — NEVER commit these!
+*.pem
+*.ppk
+
+# Large RAW camera files & course docs
+*.CR2
+*.cr2
+*.docx
+website/IMG_8284.JPG
+/index.html
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db

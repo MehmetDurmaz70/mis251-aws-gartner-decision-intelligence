@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gartner Magic Quadrant: Decision Intelligence Platforms | Mehmet Durmaz</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <img src="mehmet-portrait.jpg" alt="Mehmet Durmaz" class="nav-avatar" />
+        <span>GMQ &middot; DIP</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-pill-group">
+          <li><a href="#graphic">Graphic</a></li>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#quadrants">Quadrants</a></li>
+          <li><a href="#criteria">Criteria</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#analysis">Analysis</a></li>
+          <li><a href="#trends">Trends</a></li>
+          <li><a href="#references">References</a></li>
+        </ul>
+      </nav>
+
+      <a href="#graphic" class="btn btn-primary">Explore &rarr;</a>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section id="top" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-badge sans">Boğaziçi University &middot; MIS 251 &middot; Surname Initial: D (Durmaz)</div>
+      <h1>The Quadrant: <span>Decision Intelligence</span> Platforms</h1>
+      <p class="sans">
+        A structured review and critical analysis of Gartner's inaugural <strong>January 2026 Magic Quadrant for
+        Decision Intelligence Platforms</strong> — where <strong>Data Science, Machine Learning, Optimization, and
+        Composite AI</strong> converge to automate and govern enterprise decisions.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#graphic" class="btn btn-white">View Magic Quadrant &darr;</a>
+        <a href="#analysis" class="btn btn-primary">Critical Analysis &rarr;</a>
+      </div>
+
+      <div class="hero-student-strip sans">
+        <img src="mehmet-portrait.jpg" alt="Mehmet Durmaz" />
+        <div>
+          <div class="name">Mehmet Durmaz</div>
+          <div class="meta mono">Student ID: 2024502045 &middot; MIS 251.01 AWS Cloud HW</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prominent Interactive GMQ Graphic + Student Profile Card -->
+  <section id="graphic" class="section section-bg">
+    <div class="container">
+      <div class="center-header">
+        <div class="label-row"><span class="label-sun">&#9728;</span> <span>Interactive Magic Quadrant Graphic</span></div>
+        <h2 class="section-title">Decision Intelligence Platforms Market Map</h2>
+        <p class="section-lead sans">
+          Hover or click any vendor node — or filter by quadrant — to inspect Ability to Execute vs. Completeness of
+          Vision across Gartner's January 2026 report.
+        </p>
+      </div>
+
+      <div class="gmq-layout">
+        <!-- Interactive GMQ Chart -->
+        <div class="gmq-box">
+          <div class="gmq-top">
+            <div>
+              <h3 style="font-size:1.35rem;">Gartner Magic Quadrant: Decision Intelligence Platforms</h3>
+              <p class="sans" style="font-size:0.84rem; color:var(--text-muted);">
+                Inaugural January 2026 Edition &middot; Gartner Document #7363830
+              </p>
+            </div>
+            <div class="filter-pills" role="group" aria-label="Filter by quadrant">
+              <button class="filter-btn active" data-filter="all" type="button">All (15)</button>
+              <button class="filter-btn" data-filter="leaders" type="button">Leaders</button>
+              <button class="filter-btn" data-filter="challengers" type="button">Challengers</button>
+              <button class="filter-btn" data-filter="visionaries" type="button">Visionaries</button>
+              <button class="filter-btn" data-filter="niche" type="button">Niche Players</button>
+            </div>
+          </div>
+
+          <div class="gmq-stage">
+            <div class="svg-wrap">
+              <svg viewBox="0 0 560 430" class="gmq-svg" role="img" aria-labelledby="gmq-title">
+                <title id="gmq-title">Gartner Magic Quadrant for Decision Intelligence Platforms (January 2026)</title>
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#4a5568" />
+                  </marker>
+                </defs>
+
+                <rect x="64" y="20" width="468" height="352" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8" />
+                <rect x="298" y="20" width="234" height="176" fill="#d2f1f1" fill-opacity="0.45" />
+
+                <line x1="298" y1="20" x2="298" y2="372" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 5" />
+                <line x1="64" y1="196" x2="532" y2="196" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 5" />
+
+                <text x="78" y="42" fill="#ae1e2c" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">CHALLENGERS</text>
+                <text x="518" y="42" fill="#184e77" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="end">LEADERS</text>
+                <text x="78" y="358" fill="#966b00" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">NICHE PLAYERS</text>
+                <text x="518" y="358" fill="#007c3f" font-family="Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="end">VISIONARIES</text>
+
+                <line x1="42" y1="372" x2="42" y2="28" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arrow)" />
+                <text x="20" y="196" fill="#0f1419" font-family="Inter, sans-serif" font-size="11" font-weight="700" transform="rotate(-90 20 196)" text-anchor="middle" letter-spacing="1">
+                  ABILITY TO EXECUTE
+                </text>
+
+                <line x1="64" y1="394" x2="524" y2="394" stroke="#4a5568" stroke-width="1.5" marker-end="url(#arrow)" />
+                <text x="298" y="416" fill="#0f1419" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">
+                  COMPLETENESS OF VISION
+                </text>
+
+                <g id="gmq-vendors-layer"></g>
+              </svg>
+            </div>
+
+            <!-- Live Vendor Inspector -->
+            <div class="vendor-card" aria-live="polite">
+              <div>
+                <span class="mono" style="font-size:0.7rem; color:var(--text-muted); text-transform:uppercase;">Selected Vendor</span>
+                <div style="margin-top:6px;"><span id="v-badge" class="q-badge q-leaders">Leader</span></div>
+                <h3 id="v-name">FICO</h3>
+                <div id="v-prod" class="vendor-prod">FICO Platform (Decision Management Suite)</div>
+                <p id="v-desc" class="vendor-desc"></p>
+              </div>
+
+              <div class="meter-stack">
+                <div>
+                  <div class="meter-lbl"><span>Completeness of Vision</span><span id="v-vis-val" class="mono">94/100</span></div>
+                  <div class="meter-bar"><div id="v-vis-bar" class="meter-fill" style="width:94%;"></div></div>
+                </div>
+                <div>
+                  <div class="meter-lbl"><span>Ability to Execute</span><span id="v-exe-val" class="mono">95/100</span></div>
+                  <div class="meter-bar"><div id="v-exe-bar" class="meter-fill" style="width:95%;"></div></div>
+                </div>
+                <p class="sans" style="font-size:0.72rem; color:var(--text-muted);">
+                  Illustrative visualization based on Gartner's inaugural Jan 2026 MQ for Decision Intelligence Platforms (#7363830).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Profile Card (Photo, Name, Student Number) -->
+        <aside class="profile-card">
+          <div class="profile-img-wrap">
+            <img src="mehmet-portrait.jpg" alt="Mehmet Durmaz — Boğaziçi University MIS 251" />
+            <span class="profile-tag">ID: 2024502045</span>
+          </div>
+          <div class="profile-meta">
+            <h3>Mehmet Durmaz</h3>
+            <p class="sans" style="font-size:0.86rem; color:var(--text-muted);">Boğaziçi University &middot; MIS</p>
+            <ul class="profile-list">
+              <li><span>Course</span><strong>MIS 251.01</strong></li>
+              <li><span>Surname Initial</span><strong>D (Durmaz)</strong></li>
+              <li><span>Selected GMQ</span><strong>Decision Intelligence</strong></li>
+              <li><span>Report Date</span><strong>January 2026</strong></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. Overview Section -->
+  <section id="overview" class="section section-white">
+    <div class="container">
+      <div class="label-row"><span class="label-sun">&#9728;</span> <span>01 &middot; Overview Section</span></div>
+      <h2 class="section-title">Overview of the Gartner Magic Quadrant</h2>
+
+      <div class="overview-grid">
+        <div>
+          <p class="sans" style="color:var(--text-muted); font-size:0.98rem;">
+            The <strong>Gartner Magic Quadrant (GMQ)</strong> is a globally trusted market research framework published
+            by Gartner, Inc. (176 Magic Quadrants published annually across 13 industries). It helps enterprises compare
+            major technology providers in a clear 2&times;2 visual matrix.
+          </p>
+          <div class="big-stat">4</div>
+          <p class="sans" style="font-weight:700;">Strategic Quadrants Bridging Data Science &amp; Business Decisions</p>
+        </div>
+
+        <div class="overview-visual">
+          <h3>Two Core Evaluation Dimensions</h3>
+          <p>
+            <strong>Completeness of Vision (X-Axis):</strong> Measures how clearly a vendor understands future market
+            direction, innovates in composite AI, causal modeling, and agentic orchestration, and delivers a cohesive
+            product roadmap.
+          </p>
+          <p>
+            <strong>Ability to Execute (Y-Axis):</strong> Evaluates operational delivery today — including product
+            reliability, financial viability, global customer experience, pricing execution, and enterprise scale.
+          </p>
+        </div>
+
+        <div>
+          <h3 style="font-size:1.55rem; margin-bottom:8px;">What is Decision Intelligence?</h3>
+          <p class="sans" style="font-size:0.92rem; color:var(--text-muted);">
+            <strong>Decision Intelligence Platforms (DIPs)</strong> turn raw data science and ML predictions into
+            governed, repeatable business actions by combining:
+          </p>
+          <ul class="check-list">
+            <li>Predictive ML &amp; statistical data science</li>
+            <li>Explicit decision modeling &amp; business rules</li>
+            <li>Mathematical optimization &amp; simulation</li>
+            <li>Composite &amp; Agentic AI orchestration</li>
+            <li>Real-time decision monitoring &amp; auditability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Tilted Dual-Marquee Band -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-row marquee-tilt-1">
+      <div class="marquee-track">
+        <span>Gartner Magic Quadrant &middot; Decision Intelligence Platforms (Jan 2026) &lowast;</span>
+        <span>Completeness of Vision vs. Ability to Execute &lowast;</span>
+        <span>Boğaziçi University MIS 251 &middot; Mehmet Durmaz (2024502045) &lowast;</span>
+        <span>Gartner Magic Quadrant &middot; Decision Intelligence Platforms (Jan 2026) &lowast;</span>
+      </div>
+    </div>
+    <div class="marquee-row marquee-tilt-2">
+      <div class="marquee-track reverse">
+        <span>Leaders: FICO &middot; SAS &middot; IBM &middot; Quantexa &middot; Aera Technology &middot; ACTICO &lowast;</span>
+        <span>Data Science + Machine Learning + Optimization + Explicit Decision Modeling &lowast;</span>
+        <span>Leaders: FICO &middot; SAS &middot; IBM &middot; Quantexa &middot; Aera Technology &middot; ACTICO &lowast;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02. Explanation of Quadrants (Spatially Accurate 2x2 Positions!) -->
+  <section id="quadrants" class="section section-white">
+    <div class="container">
+      <div class="center-header">
+        <div class="label-row"><span class="label-sun">&#9728;</span> <span>02 &middot; The Four Quadrants</span></div>
+        <h2 class="section-title">Explanation of the Four Quadrants</h2>
+        <p class="section-lead sans">
+          Arranged in their exact Magic Quadrant positions. Click any card to spotlight its vendors on the interactive
+          chart above.
+        </p>
+      </div>
+
+      <div class="quad-grid">
+        <!-- TOP LEFT: Challengers -->
+        <article class="quad-card" data-quad="challengers">
+          <div class="quad-card-head">
+            <h3>Challengers</h3>
+            <span class="q-badge q-challengers">Top Left</span>
+          </div>
+          <p>
+            <strong>Challengers</strong> execute strongly today and command broad enterprise footprints, yet show a
+            narrower or more conservative vision for standalone, cross-domain decision modeling than Leaders.
+          </p>
+          <p>
+            <strong>What it signifies:</strong> Reliable, battle-tested platforms — ideal for organizations already
+            standardized on that vendor's ERP/CRM stack that prioritize operational stability.
+          </p>
+          <div class="vendor-tags">
+            <span class="vendor-tag">Oracle</span>
+            <span class="vendor-tag">Pegasystems</span>
+          </div>
+        </article>
+
+        <!-- TOP RIGHT: Leaders -->
+        <article class="quad-card" data-quad="leaders">
+          <div class="quad-card-head">
+            <h3>Leaders</h3>
+            <span class="q-badge q-leaders">Top Right</span>
+          </div>
+          <p>
+            <strong>Leaders</strong> combine strong current execution with a comprehensive vision for decision-centric
+            architectures — unifying predictive ML, rules, optimization, generative/agentic AI, and governance at scale.
+          </p>
+          <p>
+            <strong>What it signifies:</strong> Low-risk strategic choice for complex enterprises, balanced against
+            higher total cost of ownership and deeper platform commitment.
+          </p>
+          <div class="vendor-tags">
+            <span class="vendor-tag">FICO</span>
+            <span class="vendor-tag">SAS</span>
+            <span class="vendor-tag">IBM</span>
+            <span class="vendor-tag">Quantexa</span>
+            <span class="vendor-tag">Aera Technology</span>
+            <span class="vendor-tag">ACTICO</span>
+          </div>
+        </article>
+
+        <!-- BOTTOM LEFT: Niche Players -->
+        <article class="quad-card" data-quad="niche">
+          <div class="quad-card-head">
+            <h3>Niche Players</h3>
+            <span class="q-badge q-niche">Bottom Left</span>
+          </div>
+          <p>
+            <strong>Niche Players</strong> excel within a focused industry vertical (such as supply chain planning or
+            insurance compliance) or a specific functional slice like no-code business rules automation.
+          </p>
+          <p>
+            <strong>What it signifies:</strong> Frequently the smartest, highest-ROI fit for specialized business
+            units or mid-sized enterprises where broad multi-domain suites are unnecessary.
+          </p>
+          <div class="vendor-tags">
+            <span class="vendor-tag">o9 Solutions</span>
+            <span class="vendor-tag">Decisions</span>
+            <span class="vendor-tag">InRule Technology</span>
+            <span class="vendor-tag">FlexRule</span>
+          </div>
+        </article>
+
+        <!-- BOTTOM RIGHT: Visionaries -->
+        <article class="quad-card" data-quad="visionaries">
+          <div class="quad-card-head">
+            <h3>Visionaries</h3>
+            <span class="q-badge q-visionaries">Bottom Right</span>
+          </div>
+          <p>
+            <strong>Visionaries</strong> push the technical frontier — pioneering causal AI, relational knowledge
+            graphs, digital-twin simulation, and explainable logic-learning machines — while still scaling global
+            execution.
+          </p>
+          <p>
+            <strong>What it signifies:</strong> High-upside choice for data-science-forward teams seeking next-generation
+            decision modeling capabilities ahead of mainstream adoption.
+          </p>
+          <div class="vendor-tags">
+            <span class="vendor-tag">Faculty</span>
+            <span class="vendor-tag">RelationalAI</span>
+            <span class="vendor-tag">Rulex</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. Criteria for Evaluation (Teal Block) -->
+  <section id="criteria" class="section section-teal">
+    <div class="container">
+      <div class="center-header">
+        <div class="label-row"><span class="label-sun">&#9728;</span> <span>03 &middot; Evaluation Methodology</span></div>
+        <h2 class="section-title">Criteria for Evaluation</h2>
+        <p class="section-lead sans" style="color:rgba(0,0,0,0.82);">
+          Gartner evaluates Decision Intelligence Platforms across <strong>15 weighted criteria</strong> spanning two
+          core dimensions, backed by vendor briefings, product demos, and customer references.
+        </p>
+      </div>
+
+      <div data-tabs style="text-align:center;">
+        <div class="tab-switcher" role="tablist">
+          <button class="tab-btn active" data-tab="exec" type="button" role="tab">Ability to Execute (7 Criteria)</button>
+          <button class="tab-btn" data-tab="vision" type="button" role="tab">Completeness of Vision (8 Criteria)</button>
+        </div>
+
+        <div class="tab-panel active" data-panel="exec" style="text-align:left;">
+          <div class="criteria-grid">
+            <div class="criteria-card">
+              <div class="icon-circle">01</div>
+              <h4>Product / Service</h4>
+              <p>Decision modeling depth, ML/optimization integration, real-time orchestration, governance, and auditability.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">02</div>
+              <h4>Overall Viability</h4>
+              <p>Financial stability, sustained R&amp;D investment, and long-term commitment to the DIP category.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">03</div>
+              <h4>Sales Execution &amp; Pricing</h4>
+              <p>Transparent licensing, consumption pricing alignment, partner channels, and enterprise deal flexibility.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">04</div>
+              <h4>Market Responsiveness</h4>
+              <p>Track record of adapting quickly to shifting customer demands, AI regulations, and operational complexity.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">05</div>
+              <h4>Marketing Execution</h4>
+              <p>Clarity of market positioning, analyst/buyer mindshare, and thought leadership in decision intelligence.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">06–07</div>
+              <h4>Customer Experience &amp; Ops</h4>
+              <p>Implementation ease, technical support responsiveness, training quality, and global cloud operations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="vision" style="text-align:left;">
+          <div class="criteria-grid">
+            <div class="criteria-card">
+              <div class="icon-circle">01</div>
+              <h4>Market Understanding</h4>
+              <p>Depth of insight into how organizations transition from passive BI dashboards to active decision automation.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">02</div>
+              <h4>Offering Strategy</h4>
+              <p>Roadmap for composite AI (combining predictive ML, GenAI, optimization, and rules) and multi-agent flows.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">03</div>
+              <h4>Innovation</h4>
+              <p>Differentiated R&amp;D in causal modeling, decision simulation, digital twins, and automated explainability.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">04</div>
+              <h4>Business Model</h4>
+              <p>Sustainable monetization and cloud marketplace readiness aligned with measurable decision outcomes.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">05</div>
+              <h4>Vertical / Industry Strategy</h4>
+              <p>Prebuilt decision templates and compliance frameworks for banking, insurance, supply chain, and healthcare.</p>
+            </div>
+            <div class="criteria-card">
+              <div class="icon-circle">06–08</div>
+              <h4>Go-to-Market &amp; Geographic</h4>
+              <p>Cohesive sales/marketing vision and localized readiness across global and sovereign regulatory regions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Importance & Impact -->
+  <section id="impact" class="section section-bg">
+    <div class="container">
+      <div class="label-row"><span class="label-sun">&#9728;</span> <span>04 &middot; Strategic Value</span></div>
+      <h2 class="section-title">Importance &amp; Impact on Organizations</h2>
+      <p class="section-lead sans">
+        Over <strong>30,000+ enterprise tech buyers</strong> consult a Gartner Magic Quadrant before building a vendor
+        shortlist — directly shaping both buyer governance and vendor competition.
+      </p>
+
+      <div class="impact-grid">
+        <div class="impact-item">
+          <h4>Shortlisting</h4>
+          <div class="impact-num">01</div>
+          <p>
+            CIOs, CDOs, and analytics leaders use the GMQ to rapidly filter a crowded Decision Intelligence market down
+            to 3–5 finalists before running formal RFPs and technical Proofs of Concept (PoCs).
+          </p>
+        </div>
+        <div class="impact-item">
+          <h4>Risk Mitigation</h4>
+          <div class="impact-num">02</div>
+          <p>
+            Automating mission-critical business decisions (credit scoring, fraud blocking, pricing) carries high
+            regulatory risk. The GMQ gives executives a defensible benchmark to align boards and protect against buyer remorse.
+          </p>
+        </div>
+        <div class="impact-item">
+          <h4>Market Influence</h4>
+          <div class="impact-num">03</div>
+          <p>
+            Placement in Gartner's inaugural 2026 DIP Leaders quadrant dramatically accelerates enterprise deal flow and
+            defines what capabilities competing vendors must prioritize next.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outlined Giant Stroke Ticker -->
+  <div class="stroke-ticker" aria-hidden="true">
+    <div class="stroke-track">
+      <span>CRITICAL THINKING &lowast; BEYOND THE TOP-RIGHT CORNER &lowast;</span>
+      <span>STRENGTHS, BIASES &amp; BLIND SPOTS &lowast;</span>
+      <span>CRITICAL THINKING &lowast; BEYOND THE TOP-RIGHT CORNER &lowast;</span>
+    </div>
+  </div>
+
+  <!-- 05. Critical Analysis (Interactive Accordion) -->
+  <section id="analysis" class="section section-bg">
+    <div class="container">
+      <div class="faq-grid">
+        <div class="faq-visual-card">
+          <h3>Critical Analysis of the GMQ</h3>
+          <p>
+            While the Gartner Magic Quadrant is an invaluable strategic compass, MIS professionals must evaluate it
+            critically rather than treating quadrant placement as an absolute truth.
+          </p>
+          <p>
+            Click each item on the right to examine the framework's core strengths alongside its most important
+            methodological criticisms and market biases.
+          </p>
+          <div class="faq-pill-box">
+            <div class="big">5</div>
+            <div class="sans" style="font-size:0.86rem; font-weight:700;">Key Strengths &amp; Methodological Critiques</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="label-row"><span class="label-sun">&#9728;</span> <span>05 &middot; Critical Analysis</span></div>
+          <h2 class="section-title">Strengths, Limitations &amp; Biases</h2>
+
+          <div class="accordion">
+            <div class="accordion-item open">
+              <button class="accordion-trigger" type="button">
+                <span>1. Core Strengths of the GMQ Framework</span>
+                <span class="accordion-plus">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Distills complex multi-dimensional evaluations across 15 criteria into an intuitive 2&times;2 visual;
+                  pairs analyst rigor with companion <em>Critical Capabilities</em> (#7367030) use-case scoring; and
+                  helps organizations rapidly align technical data-science teams with executive decision-makers.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button">
+                <span>2. Large-Vendor &amp; "Pay-to-Play" Perceptions</span>
+                <span class="accordion-plus">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  While Gartner officially affirms that client status does not buy placement, critics note that major
+                  enterprise vendors invest heavily in dedicated analyst-relations teams who know how to frame briefings
+                  and customer references far more effectively than smaller startups.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button">
+                <span>3. The Custom &amp; Open-Source Blind Spot</span>
+                <span class="accordion-plus">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Many sophisticated data science teams build custom decision pipelines directly with Python, PyTorch,
+                  OR-Tools, and internal microservices rather than buying a commercial DIP suite. Because Gartner
+                  evaluates commercial packaged vendors, in-house open-source architectures are invisible on the chart.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button">
+                <span>4. The "Leader Bias" Fallacy</span>
+                <span class="accordion-plus">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Buyers frequently default to the top-right <em>Leaders</em> corner, overlooking that a
+                  <em>Niche Player</em> (like o9 Solutions for supply chain or Decisions for mid-market rules) or a
+                  <em>Visionary</em> (like Faculty or RelationalAI) may deliver significantly higher ROI for a specific
+                  problem domain.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" type="button">
+                <span>5. Static Annual Snapshot &amp; Opaque Weightings</span>
+                <span class="accordion-plus">+</span>
+              </button>
+              <div class="accordion-body">
+                <p>
+                  Because Agentic AI and composite decision orchestration evolve every quarter, an annual publication
+                  cycle (Jan 2026 &rarr; Jan 2027) with undisclosed exact sub-criteria weights can lag behind rapid
+                  real-world product releases.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. Recent Trends & Updates -->
+  <section id="trends" class="section section-white">
+    <div class="container">
+      <div class="center-header">
+        <div class="label-row"><span class="label-sun">&#9728;</span> <span>06 &middot; Recent Trends &amp; Updates</span></div>
+        <h2 class="section-title">Decision Intelligence Trends (2026)</h2>
+        <p class="section-lead sans">
+          Key shifts highlighted by Gartner's inaugural January 2026 Magic Quadrant for Decision Intelligence Platforms.
+        </p>
+      </div>
+
+      <div class="trends-grid">
+        <article class="trend-card">
+          <div class="trend-banner">
+            <span class="kicker">Category Creation</span>
+            <h3>Inaugural Magic Quadrant Launched</h3>
+            <div class="trend-date-bar">January 2026 &middot; Next Update: Jan 2027</div>
+          </div>
+          <div class="trend-body">
+            In January 2026, Gartner elevated Decision Intelligence Platforms to its own dedicated Magic Quadrant
+            (#7363830) and companion Critical Capabilities report (#7367030) — signaling that enterprises are moving
+            beyond passive BI dashboards to explicit, automated decision systems.
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-banner">
+            <span class="kicker">Composite &amp; Agentic AI</span>
+            <h3>ML + Rules + Optimization + Agents</h3>
+            <div class="trend-date-bar">2026 Architecture Shift</div>
+          </div>
+          <div class="trend-body">
+            Pure LLMs alone cannot guarantee deterministic, auditable business decisions. Top Leaders
+            (<strong>FICO, SAS, IBM, Quantexa, Aera, ACTICO</strong>) win by combining probabilistic machine learning
+            and agentic AI with deterministic business rules and mathematical optimization.
+          </div>
+        </article>
+
+        <article class="trend-card">
+          <div class="trend-banner">
+            <span class="kicker">Governance &amp; Explainability</span>
+            <h3>Auditable &amp; Causal Decision Modeling</h3>
+            <div class="trend-date-bar">2026 Enterprise Priority</div>
+          </div>
+          <div class="trend-body">
+            With stricter global AI regulations, buyers demand transparent decision lineage, simulation ("what-if"
+            digital twins), and explainable logic — driving rapid momentum among Visionaries like
+            <strong>Faculty, RelationalAI,</strong> and <strong>Rulex</strong>.
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. References & Sources (Official Direct Gartner Links Only) -->
+  <section id="references" class="section section-bg">
+    <div class="container">
+      <div class="label-row"><span class="label-sun">&#9728;</span> <span>07 &middot; Official Gartner Sources</span></div>
+      <h2 class="section-title">References &amp; Original Report Links</h2>
+      <p class="section-lead sans" style="margin-bottom: 32px;">
+        Direct official Gartner links for the Decision Intelligence Platforms Magic Quadrant, Critical Capabilities,
+        and evaluation methodology.
+      </p>
+
+      <ol class="ref-list sans">
+        <li>
+          <strong>Gartner, Inc.</strong> (Jan 2026). <em>Magic Quadrant for Decision Intelligence Platforms</em> (Original Report).
+          <a href="https://www.gartner.com/en/documents/7363830" target="_blank" rel="noopener">gartner.com/en/documents/7363830</a>
+        </li>
+        <li>
+          <strong>Gartner, Inc.</strong> (Jan 2026). <em>Critical Capabilities for Decision Intelligence Platforms</em> (Companion Report).
+          <a href="https://www.gartner.com/en/documents/7367030" target="_blank" rel="noopener">gartner.com/en/documents/7367030</a>
+        </li>
+        <li>
+          <strong>Gartner, Inc.</strong> (2026). <em>Understand the Methodology Behind Gartner Magic Quadrants.</em>
+          <a href="https://www.gartner.com/en/research/magic-quadrant/evaluate-markets-vendors-mq" target="_blank" rel="noopener">gartner.com/en/research/magic-quadrant/evaluate-markets-vendors-mq</a>
+        </li>
+        <li>
+          <strong>Gartner, Inc.</strong> (2026). <em>Gartner Magic Quadrant Research Hub (Live Market Index).</em>
+          <a href="https://www.gartner.com/en/research/magic-quadrant" target="_blank" rel="noopener">gartner.com/en/research/magic-quadrant</a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;">Mehmet Durmaz</strong> &middot; Student ID: <span class="mono">2024502045</span> &middot; Boğaziçi University MIS 251
+      </div>
+      <div>
+        Topic: Gartner Magic Quadrant for Decision Intelligence Platforms (D — Durmaz &middot; Jan 2026)
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
